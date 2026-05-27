@@ -1,0 +1,18 @@
+Using Git Bash
+
+
+01. Navigate to the drive
+cd /d/github/restaurant-app
+
+02.Create the Frontend folders
+mkdir -p frontend/src/components/{ui,layout,chat,menu,cart,auth,admin} frontend/src/{pages,hooks,context,services,types}
+
+03. Create the Backend folders
+mkdir -p backend/src/{controllers,routes,middleware,sockets,services,types}
+
+
+04.Create the Supabase folders
+mkdir -p supabase/{migrations,policies}
+
+
+05. 
